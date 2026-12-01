@@ -783,7 +783,9 @@ JOURNAL_OWNER_CHANGED = {
 	"1611-4434": ["International Society for Horticultural Science (ISHS)", "CABI Publishing"], # European Journal of Horticultural Science (electronic)
 	"2379-6227": ["MIT Press - Journals", "Ubiquity Press, Ltd."], # Computational Psychiatry
 	"1388-9842": ["Oxford University Press (OUP)", "Wiley-Blackwell"], # European Journal of Heart Failure
-	"1879-0844": ["Oxford University Press (OUP)", "Wiley-Blackwell"] # European Journal of Heart Failure (electronic)
+	"1879-0844": ["Oxford University Press (OUP)", "Wiley-Blackwell"], # European Journal of Heart Failure (electronic)
+	"1336-0345": ["AEPress, s.r.o.", "Springer Nature"], # Bratislava Medical Journal 
+	"0006-9248": ["AEPress, s.r.o.", "Springer Nature"], # Bratislava Medical Journal (linking)
 }
 
 # A whiltelist for denoting changes in journal full open access policy. ISSNs
@@ -1402,6 +1404,7 @@ JOURNAL_HYBRID_STATUS_CHANGED = [
     "1477-8920", # Journal of Water and Health, Gold OA since 2021
     "0021-9193", # Journal of Bacteriology, S2O since 2025
     "0933-7407", # Mycoses, Gold OA since Vol. 68, Iss. 10 (2025)
+    "8750-7587", # Journal of Applied Physiology, S2O since 2025
 ]
 
 # A whitelist to identify contract group_ids where similar cost amounts
