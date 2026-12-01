@@ -16,8 +16,8 @@ At the moment OpenAPC provides the following cost data:
 
 | Entity                      | Count                                     | Aggregated Sum (€)               | Contributing Institutions                                         |
 |-----------------------------|-------------------------------------------|----------------------------------|-------------------------------------------------------------------|
-| Articles (APCs)             |298,400                  | 628,525,987    | 491                   |
-| Monographs (BPCs)           |2,804                           | 18,576,057             | 123                            |
+| Articles (APCs)             |298,909                  | 629,983,983    | 491                   |
+| Monographs (BPCs)           |2,810                           | 18,652,555             | 123                            |
 | OA Agreements/Contracts     |1,629                 | 217,028,363   | 143                  |
 
 ## How to access the data?
@@ -1029,13 +1029,13 @@ The following institutions have contributed to OpenAPC so far:
 
 
 
-The APC data set contains information on 273,181 Open Access journal articles for which publication fees were paid on an article basis. These articles were published in fully Open Access and hybrid journals, and the corresponding fees were supported financially by 489 research-performing institutions and research funders.
+The APC data set contains information on 273,690 Open Access journal articles for which publication fees were paid on an article basis. These articles were published in fully Open Access and hybrid journals, and the corresponding fees were supported financially by 489 research-performing institutions and research funders.
 
-In total, article publication fee spending covered by the OpenAPC initiative amounted to € 568,875,822. The average payment was € 2,082 and the median was € 1,924.
+In total, article publication fee spending covered by the OpenAPC initiative amounted to € 570,333,818. The average payment was € 2,084 and the median was € 1,925.
 
-204,112 articles in the data set were published in fully open access journals. Total spending on publication fees for these articles amounts to € 389,012,235, including value-added tax; the average payment was € 1,906 (median =  € 1,761, SD = € 941).
+204,460 articles in the data set were published in fully open access journals. Total spending on publication fees for these articles amounts to € 389,937,741, including value-added tax; the average payment was € 1,907 (median =  € 1,762, SD = € 942).
 
-Hybrid open access journals rely on both publication fees and subscriptions as revenue source. 69,069 articles in the data set were published in hybrid journals. Total expenditure amounts to 179,863,587 €; the average fee was € 2,604 (median =  € 2,539, SD = € 1,198).
+Hybrid open access journals rely on both publication fees and subscriptions as revenue source. 69,230 articles in the data set were published in hybrid journals. Total expenditure amounts to 180,396,076 €; the average fee was € 2,606 (median =  € 2,541, SD = € 1,201).
 
 Articles published under OA publishing agreements, including cases where APCs are paid on an article basis within such agreements, are not included in the APC data set but are recorded in the TA data set.
 
@@ -1071,7 +1071,7 @@ Articles published under OA publishing agreements, including cases where APCs ar
 |2022   |      27,044|   2,066|     1,989|  12.4 - 11,175|           3,181|       2,910|         2,730|     2.1 - 22,210|
 |2023   |      23,934|   2,275|     2,200|  35.0 -  9,893|           3,835|       3,028|         2,866|   106.4 - 11,895|
 |2024   |      18,912|   2,434|     2,382|  10.3 -  9,758|           2,932|       3,135|         3,014|    28.4 - 13,044|
-|2025   |       9,114|   2,583|     2,427|  20.0 -  8,854|           1,489|       3,358|         3,148|    95.0 - 13,166|
+|2025   |       9,462|   2,586|     2,440|  20.0 -  8,854|           1,650|       3,353|         3,170|    95.0 - 13,166|
 |2026   |         602|   2,413|     2,281|  66.0 -  7,503|              81|       3,124|         3,195|   199.0 -  8,120|
 
 
@@ -1079,7 +1079,7 @@ Articles published under OA publishing agreements, including cases where APCs ar
 #### Additional Costs for articles (APC data set)
 
 
-In addition to APCs, additional costs have been reported for 1,625 articles in the APC data set, totalling € 563,251. The following table shows an overview of the different cost types:
+In addition to APCs, additional costs have been reported for 1,698 articles in the APC data set, totalling € 571,601. The following table shows an overview of the different cost types:
 
 
 
@@ -1087,7 +1087,7 @@ In addition to APCs, additional costs have been reported for 1,625 articles in t
 |:--------------|------------------:|-------------:|
 |colour charge  |                 96|       127,356|
 |cover charge   |                 32|        49,663|
-|other          |              1,040|       132,244|
+|other          |              1,113|       140,594|
 |page charge    |                230|       236,673|
 |payment fee    |                195|        11,160|
 |reprint        |                  6|         3,470|
@@ -1101,9 +1101,9 @@ This plot shows the cost distribution grouped by publishers. It includes only ar
 
 ### Books (BPCs)
 
-The book data set contains information on 2,804 open access books. Publication fees were supported financially by 123 research performing institutions and funders. 
+The book data set contains information on 2,810 open access books. Publication fees were supported financially by 123 research performing institutions and funders. 
 
-In total, book processing charges covered by the OpenAPC initiative amounted to € 18,576,057. The average payment was € 6,625 and the median was € 6,520.
+In total, book processing charges covered by the OpenAPC initiative amounted to € 18,652,555. The average payment was € 6,638 and the median was € 6,520.
 
 Books can be made Open Access right from the beginning ("frontlist") or only retroactively after having been published traditionally in the first place ("backlist"), which can have a big influence on the paid BPCs.
 
@@ -1130,7 +1130,7 @@ Books can be made Open Access right from the beginning ("frontlist") or only ret
 |2022   |             235|    7,717|      6,902| 1,000 - 50,000|              4|    7,352|      7,138| 3,467 - 11,666|
 |2023   |             362|    6,665|      6,000|   265 - 22,000|              7|    1,693|      1,464|   280 -  3,350|
 |2024   |             367|    6,838|      6,139|   200 - 46,372|              2|    5,059|      5,059| 2,559 -  7,558|
-|2025   |             208|    6,972|      6,160|   193 - 19,578|              2|    9,625|      9,625| 3,885 - 15,365|
+|2025   |             214|    7,134|      6,499|   193 - 19,578|              2|    9,625|      9,625| 3,885 - 15,365|
 |2026   |              28|    7,081|      5,176| 1,000 - 28,472|             NA|       NA|         NA|             NA|
 
 
@@ -1176,9 +1176,9 @@ Metadata representing publication titles or publisher names is obtained from Cro
 
 |Identifier                 | Coverage (articles)                                               | Coverage (Books)                                            |
 |:--------------------------|:------------------------------------------------------------------|-------------------------------------------------------------|
-|DOI                        |  99.78%       |88.8%   |
-|PubMed ID                  |  70.39%      | NA                                                          |
-|PubMed Central ID          |  64.78%     | NA                                                          |
+|DOI                        |  99.78%       |88.79%   |
+|PubMed ID                  |  70.26%      | NA                                                          |
+|PubMed Central ID          |  64.66%     | NA                                                          |
 
 
 

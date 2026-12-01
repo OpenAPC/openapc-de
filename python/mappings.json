@@ -218,7 +218,8 @@
       },
       "0012-9682": {
         "publisher": {
-          "2021": "Wiley-Blackwell"
+          "2021": "Wiley-Blackwell",
+          "2025": "Wiley-Blackwell"
         }
       },
       "0013-5194": {
@@ -491,6 +492,11 @@
       "0284-186X": {
         "doaj": {
           "2023": "FALSE"
+        }
+      },
+      "0302-282X": {
+        "is_hybrid": {
+          "2025": "TRUE"
         }
       },
       "0304-386X": {
@@ -953,6 +959,11 @@
           "2025": "Informa UK Limited"
         }
       },
+      "1210-7778": {
+        "publisher": {
+          "2025": "National Institute of Public Health"
+        }
+      },
       "1219-4956": {
         "doaj": {
           "2016": "FALSE",
@@ -1350,6 +1361,11 @@
           "2023": "FALSE"
         }
       },
+      "1520-9156": {
+        "publisher": {
+          "2025": "Mary Ann Liebert Inc"
+        }
+      },
       "1525-2027": {
         "doaj": {
           "2018": "FALSE",
@@ -1736,6 +1752,16 @@
           "2019": "Wiley-Blackwell"
         }
       },
+      "1792-1074": {
+        "is_hybrid": {
+          "2025": "TRUE"
+        }
+      },
+      "1802-6281": {
+        "publisher": {
+          "2025": "National Institute of Public Health"
+        }
+      },
       "1812-0792": {
         "is_hybrid": {
           "2022": "FALSE"
@@ -1836,6 +1862,11 @@
       "1880-4276": {
         "is_hybrid": {
           "2022": "FALSE"
+        }
+      },
+      "1897-4260": {
+        "publisher": {
+          "2025": "VM Media SP. zo.o VM Group SK"
         }
       },
       "1903-220X": {
@@ -2383,6 +2414,11 @@
       "2296-2565": {
         "is_hybrid": {
           "2020": "FALSE"
+        }
+      },
+      "2299-0054": {
+        "publisher": {
+          "2025": "Medycyna Praktyczna"
         }
       },
       "2304-8158": {
@@ -2960,6 +2996,7 @@
     "Accounting, Auditing &amp; Accountability Journal": "Accounting, Auditing & Accountability Journal",
     "Acta Agriculturae Scandinavica, Section B — Soil &amp; Plant Science": "Acta Agriculturae Scandinavica, Section B — Soil & Plant Science",
     "Acta Dermato-Venereologica": "Acta Dermato Venereologica",
+    "Addictology": "ADIKTOLOGIE Journal",
     "Administration &amp; Society": "Administration & Society",
     "Adsorption Science &amp; Technology": "Adsorption Science & Technology",
     "Advanced Synthesis &amp; Catalysis": "Advanced Synthesis & Catalysis",
@@ -3290,6 +3327,7 @@
     "J. Mater. Chem. A": "Journal of Materials Chemistry A",
     "J. Mater. Chem. B": "Journal of Materials Chemistry B",
     "J. Mater. Chem. C": "Journal of Materials Chemistry C",
+    "JACC": "Journal of the American College of Cardiology",
     "JACEP Open": "Journal of the American College of Emergency Physicians Open",
     "JNCI: Journal of the National Cancer Institute": "JNCI Journal of the National Cancer Institute",
     "JOURNAL OF CLINICAL AND DIAGNOSTIC RESEARCH": "Journal of Clinical and Diagnostic Research",
@@ -3300,6 +3338,7 @@
     "Journal für Verbraucherschutz und Lebensmittelsicherheit": "Journal of Consumer Protection and Food Safety",
     "Journal of Agricultural, Biological, and Environmental Statistics": "Journal of Agricultural, Biological and Environmental Statistics",
     "Journal of Alzheimer's disease": "Journal of Alzheimer's Disease",
+    "Journal of Alzheimer’s Disease": "Journal of Alzheimer's Disease",
     "Journal of Applied Poultry Research": "The Journal of Applied Poultry Research",
     "Journal of BUON (J BUON)": "Journal of Balkan Union of Oncology",
     "Journal of Banking &amp; Finance": "Journal of Banking & Finance",
