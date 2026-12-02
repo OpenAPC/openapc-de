@@ -12,7 +12,7 @@ import openapc_toolkit as oat
 UD_FILE = "../data/unresolved_duplicates.csv"
 
 EMPTY_LINE = ["NA","","NA","NA","NA","NA","NA","NA","NA","NA","NA","NA","FALSE","NA","NA","NA","NA","NA"]
-QUOTE_MASK = [True, False, False, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True]
+QUOTE_MASK = [True, False, False, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True]
 REPLACEMENT = "---replace---"
 
 ARG_HELP_STRINGS = {
