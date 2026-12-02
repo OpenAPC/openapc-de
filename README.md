@@ -16,7 +16,7 @@ At the moment OpenAPC provides the following cost data:
 
 | Entity                      | Count                                     | Aggregated Sum (€)               | Contributing Institutions                                         |
 |-----------------------------|-------------------------------------------|----------------------------------|-------------------------------------------------------------------|
-| Articles (APCs)             |298,909                  | 629,983,983    | 491                   |
+| Articles (APCs)             |299,080                  | 630,446,601    | 493                   |
 | Monographs (BPCs)           |2,810                           | 18,652,555             | 123                            |
 | OA Agreements/Contracts     |1,629                 | 217,028,363   | 143                  |
 
@@ -530,6 +530,7 @@ The following institutions have contributed to OpenAPC so far:
 
 <details>
 
+- [ADERA](http://www.adera.fr/)
 - [ANSES - Agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail](https://www.anses.fr/en)
 - ANSM - Agence Nationale de Sécurité des Médicaments et des produits de santé
 - AgroParisTech
@@ -642,6 +643,7 @@ The following institutions have contributed to OpenAPC so far:
 - Université de Reims Champagne-Ardenne
 - Université de Rennes
 - Université de Rennes II Haute-Bretagne
+- [Université de Rouen Normandie](https://www.univ-rouen.fr)
 - Université de Strasbourg
 - Université de Technologie de Compiègne
 - Université de Toulon
@@ -1029,13 +1031,13 @@ The following institutions have contributed to OpenAPC so far:
 
 
 
-The APC data set contains information on 273,690 Open Access journal articles for which publication fees were paid on an article basis. These articles were published in fully Open Access and hybrid journals, and the corresponding fees were supported financially by 489 research-performing institutions and research funders.
+The APC data set contains information on 273,861 Open Access journal articles for which publication fees were paid on an article basis. These articles were published in fully Open Access and hybrid journals, and the corresponding fees were supported financially by 491 research-performing institutions and research funders.
 
-In total, article publication fee spending covered by the OpenAPC initiative amounted to € 570,333,818. The average payment was € 2,084 and the median was € 1,925.
+In total, article publication fee spending covered by the OpenAPC initiative amounted to € 570,796,436. The average payment was € 2,084 and the median was € 1,925.
 
-204,460 articles in the data set were published in fully open access journals. Total spending on publication fees for these articles amounts to € 389,937,741, including value-added tax; the average payment was € 1,907 (median =  € 1,762, SD = € 942).
+204,600 articles in the data set were published in fully open access journals. Total spending on publication fees for these articles amounts to € 390,306,094, including value-added tax; the average payment was € 1,908 (median =  € 1,762, SD = € 943).
 
-Hybrid open access journals rely on both publication fees and subscriptions as revenue source. 69,230 articles in the data set were published in hybrid journals. Total expenditure amounts to 180,396,076 €; the average fee was € 2,606 (median =  € 2,541, SD = € 1,201).
+Hybrid open access journals rely on both publication fees and subscriptions as revenue source. 69,261 articles in the data set were published in hybrid journals. Total expenditure amounts to 180,490,342 €; the average fee was € 2,606 (median =  € 2,541, SD = € 1,201).
 
 Articles published under OA publishing agreements, including cases where APCs are paid on an article basis within such agreements, are not included in the APC data set but are recorded in the TA data set.
 
@@ -1070,8 +1072,8 @@ Articles published under OA publishing agreements, including cases where APCs ar
 |2021   |      25,365|   1,799|     1,753|  27.0 -  8,341|           3,890|       2,568|         2,520|    30.2 - 11,400|
 |2022   |      27,044|   2,066|     1,989|  12.4 - 11,175|           3,181|       2,910|         2,730|     2.1 - 22,210|
 |2023   |      23,934|   2,275|     2,200|  35.0 -  9,893|           3,835|       3,028|         2,866|   106.4 - 11,895|
-|2024   |      18,912|   2,434|     2,382|  10.3 -  9,758|           2,932|       3,135|         3,014|    28.4 - 13,044|
-|2025   |       9,462|   2,586|     2,440|  20.0 -  8,854|           1,650|       3,353|         3,170|    95.0 - 13,166|
+|2024   |      18,911|   2,434|     2,382|  10.3 -  9,758|           2,932|       3,135|         3,014|    28.4 - 13,044|
+|2025   |       9,603|   2,586|     2,442|  20.0 -  8,854|           1,681|       3,347|         3,165|    95.0 - 13,166|
 |2026   |         602|   2,413|     2,281|  66.0 -  7,503|              81|       3,124|         3,195|   199.0 -  8,120|
 
 
@@ -1177,8 +1179,8 @@ Metadata representing publication titles or publisher names is obtained from Cro
 |Identifier                 | Coverage (articles)                                               | Coverage (Books)                                            |
 |:--------------------------|:------------------------------------------------------------------|-------------------------------------------------------------|
 |DOI                        |  99.78%       |88.79%   |
-|PubMed ID                  |  70.26%      | NA                                                          |
-|PubMed Central ID          |  64.66%     | NA                                                          |
+|PubMed ID                  |  70.21%      | NA                                                          |
+|PubMed Central ID          |  64.62%     | NA                                                          |
 
 
 
