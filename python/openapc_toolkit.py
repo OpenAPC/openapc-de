@@ -55,6 +55,8 @@ ISSN_RE = re.compile(r"^(?P<first_part>\d{4})\-(?P<second_part>\d{3})(?P<check_d
 # regex for ROR IDs, see also https://ror.readme.io/docs/ror-identifier-pattern
 ROR_RE = re.compile(r"^((https?://)?ror.org/)?0[a-z0-9]{6}[0-9]{2}$")
 
+OPENCOSTID_RE = re.compile(r"^oc-[0-9a-z]+-\d+")
+
 
 OAI_COLLECTION_CONTENT = OrderedDict([
     ("institution", "intact:institution"),
@@ -1859,6 +1861,28 @@ def get_metadata_from_ror(ror_id):
     ret["success"] = True
     return ret
 
+def get_metadata_from_opencost(opencostid):
+    """
+    Look up an opencostid and extract metadata relevant to the contracts table
+    """
+    ret = {"success": False}
+    opencostid = opencostid.strip()
+    if not OPENCOSTID_RE.match(opencostid):
+        msg = "Regex mismatch: {} does not seem to be a valid opencostid."
+        ret["error_msg"] = msg.format(opencostid)
+        return ret
+    url = "https://opencost.de/" + opencostid + ".json"
+    try:
+        req = Request(url)
+        response = urlopen(req)
+        content_string = response.read()
+        ret["data"] = json.loads(content_string)
+    except HTTPError as httpe:
+        ret['error_msg'] = 'HTTPError: {} - {}'.format(httpe.code, httpe.reason)
+        return ret
+    ret["success"] = True
+    return ret
+
 def search_institution_in_ror(name, exact_term=True):
     """
     Look up an institution (exact name) in ROR and extract all metadata.
@@ -2159,7 +2183,7 @@ def _process_agreement_value(agreement, row_num):
         "identifier": "NA"
     }
     identifier_dict = CONTRACTS_LOOKUP.get_by_identifier(agreement)
-    if identifier_dict is not None: # agreement is an esac id
+    if identifier_dict is not None: # agreement is a known identifier (ESAC ID/opencostid)
         ret["identifier"] = agreement
         ret["contract_name"] = identifier_dict["contract_name"][0]
         if len(identifier_dict["consortium"]) > 0:
@@ -2199,8 +2223,19 @@ def _process_agreement_value(agreement, row_num):
         ret["contract_name"] = contract_name
         ret["consortium"] = esac_entry["Consortia / Institution"]
         return ret
+    opencost = get_metadata_from_opencost(agreement)
+    if opencost["success"] == True:
+        data = opencost["data"]
+        if "esac_id" in data:
+            msg = "Line %s: Discovered an ESAC ID (%s) during opencostid lookup (%s). Restarting with ESAC ID."
+            logging.info(msg, row_num, data["esac_id"], agreement)
+            return _process_agreement_value(data["esac_id"], row_num)
+        ret["identifier"] = agreement
+        ret["contract_name"] = data["contract_name"]
+        ret["consortium"] = data.get("negotiator", "NA")
+        return ret
     ret["contract_name"] = agreement
-    msg = "Line %s: agreement '%s' not found in contracts.csv or ESAC registry, value will be used as is"
+    msg = "Line %s: agreement '%s' not found in contracts.csv, ESAC registry or opencost registry, value will be used as is"
     logging.info(msg, row_num, agreement)
     return ret
 
