@@ -17,7 +17,7 @@ At the moment OpenAPC provides the following cost data:
 | Entity                      | Count                                     | Aggregated Sum (€)               | Contributing Institutions                                         |
 |-----------------------------|-------------------------------------------|----------------------------------|-------------------------------------------------------------------|
 | Articles (APCs)             |299,082                  | 630,452,490    | 493                   |
-| Monographs (BPCs)           |2,810                           | 18,652,555             | 123                            |
+| Monographs (BPCs)           |2,811                           | 18,653,782             | 123                            |
 | OA Agreements/Contracts     |1,629                 | 217,028,363   | 143                  |
 
 ## How to access the data?
@@ -1103,9 +1103,9 @@ This plot shows the cost distribution grouped by publishers. It includes only ar
 
 ### Books (BPCs)
 
-The book data set contains information on 2,810 open access books. Publication fees were supported financially by 123 research performing institutions and funders. 
+The book data set contains information on 2,811 open access books. Publication fees were supported financially by 123 research performing institutions and funders. 
 
-In total, book processing charges covered by the OpenAPC initiative amounted to € 18,652,555. The average payment was € 6,638 and the median was € 6,520.
+In total, book processing charges covered by the OpenAPC initiative amounted to € 18,653,782. The average payment was € 6,636 and the median was € 6,520.
 
 Books can be made Open Access right from the beginning ("frontlist") or only retroactively after having been published traditionally in the first place ("backlist"), which can have a big influence on the paid BPCs.
 
@@ -1132,7 +1132,7 @@ Books can be made Open Access right from the beginning ("frontlist") or only ret
 |2022   |             235|    7,717|      6,902| 1,000 - 50,000|              4|    7,352|      7,138| 3,467 - 11,666|
 |2023   |             362|    6,665|      6,000|   265 - 22,000|              7|    1,693|      1,464|   280 -  3,350|
 |2024   |             367|    6,838|      6,139|   200 - 46,372|              2|    5,059|      5,059| 2,559 -  7,558|
-|2025   |             214|    7,134|      6,499|   193 - 19,578|              2|    9,625|      9,625| 3,885 - 15,365|
+|2025   |             215|    7,106|      6,399|   193 - 19,578|              2|    9,625|      9,625| 3,885 - 15,365|
 |2026   |              28|    7,081|      5,176| 1,000 - 28,472|             NA|       NA|         NA|             NA|
 
 
@@ -1178,7 +1178,7 @@ Metadata representing publication titles or publisher names is obtained from Cro
 
 |Identifier                 | Coverage (articles)                                               | Coverage (Books)                                            |
 |:--------------------------|:------------------------------------------------------------------|-------------------------------------------------------------|
-|DOI                        |  99.78%       |88.79%   |
+|DOI                        |  99.78%       |88.76%   |
 |PubMed ID                  |  70.21%      | NA                                                          |
 |PubMed Central ID          |  64.62%     | NA                                                          |
 
