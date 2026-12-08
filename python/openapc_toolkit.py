@@ -2780,5 +2780,3 @@ def print_c(text):
 
 def print_m(text):
     print(colorize(text, "magenta"))
-
-get_pubmed_metadata_from_nih("10.1371/journal.pone.0217237")
