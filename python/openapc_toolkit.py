@@ -1907,7 +1907,50 @@ def search_institution_in_ror(name, exact_term=True):
     ret["success"] = True
     return ret
 
-def get_metadata_from_pubmed(doi_string, retry=10):
+def get_pubmed_metadata_from_nih(doi):
+    """
+    Use the NIH PMC ID Converter API to obtain PMID/PMCID for a given DOI
+
+    Args:
+        doi: A string representing a doi.
+    Returns:
+        A dict with a key 'success'. If data extraction was successful,
+        'success' will be True and the dict will have a second entry 'data'
+        which contains the extracted metadata (pmid, pmcid) as another dict.
+
+        If data extraction failed, 'success' will be False and the dict will
+        contain a second entry 'error_msg' with a string value
+        stating the reason.
+    """
+    doi = get_normalised_DOI(doi)
+    if doi is None:
+        return {"success": False,
+                "error_msg": "Parse Error: '{}' is no valid DOI".format(doi_string)
+               }
+    url = "https://pmc.ncbi.nlm.nih.gov/tools/idconv/api/v1/articles/?tool=OpenAPC&email=openapc@uni-bielefeld.de&idtype=doi&ids="
+    url += doi
+    ret_value = {'success': True}
+    try:
+        request = requests.get(url)
+        root = ET.fromstring(request.text)
+        pubmed_data = {}
+        result = root.find("record")
+        pubmed_data = {}
+        for key in ["pmid", "pmcid"]:
+            pubmed_data[key] = result.attrib.get(key, None)
+        ret_value['data'] = pubmed_data
+    except HTTPError as httpe:
+        ret_value['success'] = False
+        ret_value['error_msg'] = "HTTPError: {} - {}".format(httpe.code, httpe.reason)
+    except URLError as urle:
+        ret_value['success'] = False
+        ret_value['error_msg'] = "URLError: {}".format(urle.reason)
+    except ET.ParseError as etpe:
+        ret_value['success'] = False
+        ret_value['error_msg'] = "ElementTree Parse Error: {}".format(etpe.msg)
+    return ret_value
+
+def get_pubmed_metadata_from_europepmc(doi_string, retry=10):
     """
     Look up a DOI in Europe PMC and extract Pubmed ID and Pubmed Central ID
 
@@ -1958,11 +2001,11 @@ def get_metadata_from_pubmed(doi_string, retry=10):
         ret_value['error_msg'] = "URLError: {}".format(urle.reason)
     except ET.ParseError as etpe:
         if retry > 0:
-            msg = ("Encountered a ParseError while reading XML from Pubmed, " +
+            msg = ("Encountered a ParseError while reading XML from Europe PMC, " +
             "retrying after 3 seconds...")
             logging.warning(msg)
             sleep(3)
-            return get_metadata_from_pubmed(doi_string, retry - 1)
+            return get_pubmed_metadata_from_europepmc(doi_string, retry - 1)
         else:
             ret_value['success'] = False
             ret_value['error_msg'] = "ElementTree Parse Error: {}".format(etpe.msg)
@@ -2496,7 +2539,7 @@ def process_row(row, row_num, column_map, num_required_columns, additional_isbn_
                     break
         # include pubmed metadata
         if not no_pubmed_lookup and record_type == "journal-article":
-            pubmed_result = get_metadata_from_pubmed(doi)
+            pubmed_result = get_pubmed_metadata_from_nih(doi)
             if pubmed_result["success"]:
                 logging.info("Pubmed: DOI resolved: " + doi)
                 data = pubmed_result["data"]
@@ -2737,3 +2780,5 @@ def print_c(text):
 
 def print_m(text):
     print(colorize(text, "magenta"))
+
+get_pubmed_metadata_from_nih("10.1371/journal.pone.0217237")
