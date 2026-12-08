@@ -1907,7 +1907,7 @@ def search_institution_in_ror(name, exact_term=True):
     ret["success"] = True
     return ret
 
-def get_pubmed_metadata_from_nih(doi):
+def get_pubmed_metadata_from_nih(doi, retry=5):
     """
     Use the NIH PMC ID Converter API to obtain PMID/PMCID for a given DOI
 
@@ -1930,9 +1930,11 @@ def get_pubmed_metadata_from_nih(doi):
     url = "https://pmc.ncbi.nlm.nih.gov/tools/idconv/api/v1/articles/?tool=OpenAPC&email=openapc@uni-bielefeld.de&idtype=doi&ids="
     url += doi
     ret_value = {'success': True}
+    xml_response = None
     try:
         request = requests.get(url)
-        root = ET.fromstring(request.text)
+        xml_response = request.text
+        root = ET.fromstring(xml_response)
         pubmed_data = {}
         result = root.find("record")
         pubmed_data = {}
@@ -1946,8 +1948,14 @@ def get_pubmed_metadata_from_nih(doi):
         ret_value['success'] = False
         ret_value['error_msg'] = "URLError: {}".format(urle.reason)
     except ET.ParseError as etpe:
+        if retry > 0:
+            msg = ("Encountered a ParseError while reading XML from Europe PMC, " +
+            "retrying after 3 seconds. XML response was: {}")
+            logging.warning(msg.format(xml_response))
+            sleep(3)
+            return get_pubmed_metadata_from_nih(doi, retry - 1)
         ret_value['success'] = False
-        ret_value['error_msg'] = "ElementTree Parse Error: {}".format(etpe.msg)
+        ret_value['error_msg'] = "ElementTree Parse Error: {}, occured while parsing XML response: {}".format(etpe.msg, xml_response)
     return ret_value
 
 def get_pubmed_metadata_from_europepmc(doi_string, retry=10):
