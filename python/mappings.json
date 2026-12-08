@@ -305,7 +305,8 @@
       },
       "0024-094X": {
         "publisher": {
-          "2022": "MIT Press - Journals"
+          "2022": "MIT Press - Journals",
+          "2025": "MIT Press - Journals"
         }
       },
       "0025-5572": {
@@ -1972,6 +1973,11 @@
           "2019": "FALSE"
         }
       },
+      "1988-5202": {
+        "publisher": {
+          "2025": "Universidad de Alicante Servicio de Publicaciones"
+        }
+      },
       "1991-9603": {
         "is_hybrid": {
           "2025": "FALSE"
@@ -2852,6 +2858,11 @@
           "2023": "FALSE"
         }
       },
+      "2731-4596": {
+        "is_hybrid": {
+          "2025": "FALSE"
+        }
+      },
       "2731-4642": {
         "is_hybrid": {
           "2025": "TRUE"
@@ -2903,6 +2914,11 @@
         }
       },
       "2950-5909": {
+        "is_hybrid": {
+          "2025": "FALSE"
+        }
+      },
+      "3059-3220": {
         "is_hybrid": {
           "2025": "FALSE"
         }
@@ -3480,6 +3496,7 @@
     "Mutation Research - Reviews in Mutation Research": "Mutation Research/Reviews in Mutation Research",
     "Mutation Research/Genetic Toxicology and Environmental Mutagenesis": "Mutation Research - Genetic Toxicology and Environmental Mutagenesis",
     "NAVIGATION": "Navigation",
+    "NAVIGATION: Journal of the Institute of Navigation": "Navigation",
     "Nanoscale Horiz.": "Nanoscale Horizons",
     "Nat. Prod. Rep.": "Natural Product Reports",
     "Natural Hazards and Earth System Science": "Natural Hazards and Earth System Sciences",
