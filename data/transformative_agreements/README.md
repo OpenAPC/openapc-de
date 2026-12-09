@@ -16,7 +16,7 @@ Academic institutions and research funders globally are invited to contribute da
 
 ## Overview
 
-This dataset contains information on 268,575 articles, published at 583 institutions under 316 different transformative agreements. The data can also be inspected as a [treemap visualisation](https://treemaps.openapc.net/apcdata/ta-euro/).
+This dataset contains information on 268,715 articles, published at 583 institutions under 316 different transformative agreements. The data can also be inspected as a [treemap visualisation](https://treemaps.openapc.net/apcdata/ta-euro/).
 
 ### Breakdown by agreement
 
@@ -26,11 +26,11 @@ This dataset contains information on 268,575 articles, published at 583 institut
 |:------------------------------------------------------------------------------------------------------------------------------------------------|--------:|
 |Springer Nature (DEAL) 2020-2023                                                                                                                 |    31287|
 |Wiley (DEAL) 2019-2023                                                                                                                           |    20847|
-|Springer Nature (DEAL) 2024-2028                                                                                                                 |    13750|
+|Springer Nature (DEAL) 2024-2028                                                                                                                 |    13780|
 |Springer Compact                                                                                                                                 |    13332|
 |Elsevier (CSAL) 2020-2023                                                                                                                        |    10742|
-|Elsevier (DEAL) 2023-2028                                                                                                                        |     9723|
-|Wiley (DEAL) 2024-2028                                                                                                                           |     7351|
+|Elsevier (DEAL) 2023-2028                                                                                                                        |     9818|
+|Wiley (DEAL) 2024-2028                                                                                                                           |     7366|
 |Elsevier (CSAL) 2024-2028                                                                                                                        |     5905|
 |Sage (CRKN) 2021-2023                                                                                                                            |     5811|
 |Elsevier (FinELib) 2021-2023                                                                                                                     |     4784|
@@ -454,6 +454,7 @@ This dataset contains information on 268,575 articles, published at 583 institut
 |Potsdam U                                                                             |      592|
 |KTH Royal Institute of Technology                                                     |      590|
 |Natural Resources Institute Finland                                                   |      590|
+|Hamburg TUHH                                                                          |      588|
 |TU Bergakademie Freiberg                                                              |      585|
 |University of Manchester                                                              |      585|
 |University of Veterinary Medicine Vienna                                              |      579|
@@ -488,7 +489,6 @@ This dataset contains information on 268,575 articles, published at 583 institut
 |Agroscope                                                                             |      455|
 |Erasmus MC                                                                            |      453|
 |McGill University                                                                     |      449|
-|Hamburg TUHH                                                                          |      448|
 |Academic Medical Center (AMC)                                                         |      447|
 |Medizinische Hochschule Hannover                                                      |      442|
 |University of Alberta                                                                 |      435|
