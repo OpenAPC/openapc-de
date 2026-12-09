@@ -16,7 +16,7 @@ At the moment OpenAPC provides the following cost data:
 
 | Entity                      | Count                                     | Aggregated Sum (€)               | Contributing Institutions                                         |
 |-----------------------------|-------------------------------------------|----------------------------------|-------------------------------------------------------------------|
-| Articles (APCs)             |299,305                  | 630,945,259    | 495                   |
+| Articles (APCs)             |299,305                  | 630,945,391    | 495                   |
 | Monographs (BPCs)           |2,811                           | 18,653,782             | 123                            |
 | OA Agreements/Contracts     |1,629                 | 217,028,363   | 143                  |
 
@@ -1035,9 +1035,9 @@ The following institutions have contributed to OpenAPC so far:
 
 The APC data set contains information on 274,086 Open Access journal articles for which publication fees were paid on an article basis. These articles were published in fully Open Access and hybrid journals, and the corresponding fees were supported financially by 493 research-performing institutions and research funders.
 
-In total, article publication fee spending covered by the OpenAPC initiative amounted to € 571,295,094. The average payment was € 2,084 and the median was € 1,925.
+In total, article publication fee spending covered by the OpenAPC initiative amounted to € 571,295,226. The average payment was € 2,084 and the median was € 1,925.
 
-204,792 articles in the data set were published in fully open access journals. Total spending on publication fees for these articles amounts to € 390,723,923, including value-added tax; the average payment was € 1,908 (median =  € 1,763, SD = € 943).
+204,792 articles in the data set were published in fully open access journals. Total spending on publication fees for these articles amounts to € 390,724,055, including value-added tax; the average payment was € 1,908 (median =  € 1,763, SD = € 943).
 
 Hybrid open access journals rely on both publication fees and subscriptions as revenue source. 69,294 articles in the data set were published in hybrid journals. Total expenditure amounts to 180,571,171 €; the average fee was € 2,606 (median =  € 2,541, SD = € 1,201).
 
