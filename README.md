@@ -81,7 +81,7 @@ The following institutions have contributed to OpenAPC so far:
 - [HAWK Hochschule für angewandte Wissenschaft und Kunst Hildesheim/Holzminden/Göttingen](https://www.hawk.de/de/hochschule/organisation-und-personen/zentrale-einrichtungen/zentrum-fuer-information-medien-und-technologie/bibliothek/openaccess)
 - [HafenCity Universität Hamburg](https://www.hcu-hamburg.de/en/library/writing-publishing/open-access-in-research)
 - [Hamburg University of Applied Sciences](https://www.haw-hamburg.de/hibs/publizieren/publikationsfonds/)
-- [Hamburg University of Technology](https://www.tub.tu-harburg.de/publizieren/openaccess/)
+- [Hamburg University of Technology](https://www.tub.tuhh.de/en/publishing/openaccess/financing/publishing-fund/)
 - [Heidelberg University](http://www.ub.uni-heidelberg.de/Englisch/service/openaccess/publikationsfonds.html)
 - [Heinrich-Heine-Universität Düsseldorf](https://www.ulb.hhu.de/en/research-teaching-publishing/understanding-using-and-financing-open-access/hhu-open-access-fund)
 - [Hertie School](https://www.hertie-school.org/en/research/publishing-and-research-data)
