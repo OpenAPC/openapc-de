@@ -1815668,7 +1815668,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-frontiers2024zbmed-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1815711,7 +1815711,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-plos-12</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1815754,7 +1815754,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-cogitatio-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1815797,7 +1815797,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-doab-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1815840,7 +1815840,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-datacitetib-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1815883,7 +1815883,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-plos-11</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1815926,7 +1815926,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-cogitatio-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1815969,7 +1815969,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-vdi2023tib-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1816012,7 +1816012,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2025tib-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1816055,7 +1816055,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2023tib-2</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1816098,7 +1816098,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-scoap2025-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1816141,7 +1816141,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-scipost-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1816184,7 +1816184,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-plos-11</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1816227,7 +1816227,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-scipost-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1816270,7 +1816270,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-cogitatio-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1816313,7 +1816313,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-scoap2025-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1816356,7 +1816356,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2025tib-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1816399,7 +1816399,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2024tib-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1816442,7 +1816442,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2023tib-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1816485,7 +1816485,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2023tib-2</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1816528,7 +1816528,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-olh-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1816571,7 +1816571,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-transcript-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1816614,7 +1816614,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-transcript-2</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1816657,7 +1816657,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-doaj-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1816700,7 +1816700,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-doab-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1816743,7 +1816743,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-verfblog-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1816786,7 +1816786,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-ems-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1816829,7 +1816829,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-datacitetib-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1816872,7 +1816872,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-msp-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1816915,7 +1816915,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-obp-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1816958,7 +1816958,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-ku-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1817001,7 +1817001,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-lsp-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1817044,7 +1817044,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-oleconzbw-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1817087,7 +1817087,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-aphys-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1817130,7 +1817130,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-berghahn-3</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1817173,7 +1817173,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-anrev2017heb-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1817216,7 +1817216,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-doaj-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1817259,7 +1817259,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-doab-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1817302,7 +1817302,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-scoap2025-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1817345,7 +1817345,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-doaj-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1817388,7 +1817388,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-olh-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1817431,7 +1817431,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-scipost-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1817474,7 +1817474,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-plos2025tib-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1817517,7 +1817517,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-trs-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1817560,7 +1817560,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-scoap2025-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1817603,7 +1817603,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-scoap2025-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1817646,7 +1817646,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-janeway-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1817689,7 +1817689,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2023tib-2</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1817732,7 +1817732,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-vdi2023tib-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1817775,7 +1817775,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-scoap2025-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1817818,7 +1817818,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-edp2025tib-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1817861,7 +1817861,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-doaj-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1817904,7 +1817904,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-datacitetib-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1817947,7 +1817947,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-cogitatio-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1817990,7 +1817990,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-frontiers2024zbmed-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1818033,7 +1818033,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-mdpi2025zbmed-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1818076,7 +1818076,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-vdi2023tib-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1818119,7 +1818119,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-datacitetib-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1818162,7 +1818162,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-frontiers2024zbmed-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1818205,7 +1818205,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-plos-11</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1818248,7 +1818248,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-scoap2025-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1818291,7 +1818291,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-cogitatio-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1818334,7 +1818334,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-bmjbsb-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1818377,7 +1818377,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-scipost-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1818420,7 +1818420,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-olh-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1818463,7 +1818463,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2023tib-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1818506,7 +1818506,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2023tib-2</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1818549,7 +1818549,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-transcript-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1818592,7 +1818592,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-transcript-2</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1818635,7 +1818635,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-cogitatio-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1818678,7 +1818678,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-datacitetib-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1818721,7 +1818721,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-cop-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1818764,7 +1818764,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-degruy2025sub-6</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1818807,7 +1818807,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-scipost-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1818850,7 +1818850,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-scoap2025-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1818893,7 +1818893,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-scoap2025-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1818936,7 +1818936,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-olh-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1818979,7 +1818979,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-cogitatio-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1819022,7 +1819022,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-oleconzbw-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1819065,7 +1819065,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-scipost-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1819108,7 +1819108,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-verfblog-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1819151,7 +1819151,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-frontiers2024zbmed-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1819194,7 +1819194,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-datacitetib-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1819237,7 +1819237,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-transcript-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1819286,7 +1819286,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-mdpi2025zbmed-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1819329,7 +1819329,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-verfblog-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1819372,7 +1819372,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2025tib-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1819415,7 +1819415,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2023tib-2</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1819458,7 +1819458,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-olh-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1819501,7 +1819501,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-scipost-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1819544,7 +1819544,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-transcript-2</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1819587,7 +1819587,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-doab-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1819630,7 +1819630,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-ems-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1819673,7 +1819673,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-edp-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1819716,7 +1819716,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-msp-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1819759,7 +1819759,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-ku-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1819802,7 +1819802,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-lsp-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1819845,7 +1819845,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-oleconzbw-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1819888,7 +1819888,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-mit-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1819931,7 +1819931,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-anrev2017heb-2</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1819974,7 +1819974,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-doaj-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1820017,7 +1820017,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-ems2024sub-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1820060,7 +1820060,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-iwa2024horpk-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1820103,7 +1820103,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-scoap-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1820146,7 +1820146,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-scoap2025-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1820189,7 +1820189,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2024tib-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1820232,7 +1820232,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-educonsortoa2025fiderz-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1820275,7 +1820275,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-verfblog-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1820318,7 +1820318,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-datacitetib-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1820361,7 +1820361,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2025slub-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1820404,7 +1820404,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-frontiers2024zbmed-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1820447,7 +1820447,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-transcript-2</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1820490,7 +1820490,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-scoap2025-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1820533,7 +1820533,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-plos2025tib-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1820576,7 +1820576,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-doaj-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1820619,7 +1820619,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-cogitatio-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1820662,7 +1820662,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-scipost-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1820705,7 +1820705,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-scoap2025-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1820748,7 +1820748,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2024tib-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1820791,7 +1820791,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-doab-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1820834,7 +1820834,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-datacitetib-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1820877,7 +1820877,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-cogitatio-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1820920,7 +1820920,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-datacitetib-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1820963,7 +1820963,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-olh-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1821006,7 +1821006,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-obp-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1821049,7 +1821049,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-oleconzbw-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1821092,7 +1821092,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-doab-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1821135,7 +1821135,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-doaj-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1821178,7 +1821178,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-scoap2025-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1821221,7 +1821221,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-verfblog-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1821264,7 +1821264,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2026fidsoz-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1821307,7 +1821307,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-plos-6</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1821350,7 +1821350,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-plos-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1821393,7 +1821393,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-plos-11</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1821436,7 +1821436,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-arxiv-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1821479,7 +1821479,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-oleconzbw-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1821522,7 +1821522,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-frontiers2024zbmed-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1821565,7 +1821565,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-transcript-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1821608,7 +1821608,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-transcript-2</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1821651,7 +1821651,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-scoap2025-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1821700,7 +1821700,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-cop-2</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1821743,7 +1821743,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-cogitatio-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1821786,7 +1821786,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-doab-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1821829,7 +1821829,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-doaj-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1821872,7 +1821872,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2024tib-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1821915,7 +1821915,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2025tib-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1821958,7 +1821958,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2023tib-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1822001,7 +1822001,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2023tib-2</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1822044,7 +1822044,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-obp-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1822087,7 +1822087,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-olh-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1822130,7 +1822130,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-scipost-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1822173,7 +1822173,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-scoap2025-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1822216,7 +1822216,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-transcript-2</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1822259,7 +1822259,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-verfblog-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1822302,7 +1822302,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-educonsortoa2025fiderz-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1822345,7 +1822345,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-oleconzbw-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1822388,7 +1822388,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2025slub-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1822431,7 +1822431,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2025slub-2</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1822474,7 +1822474,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2025slub-3</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1822517,7 +1822517,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-obp-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1822560,7 +1822560,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-bmjbsb-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1822609,7 +1822609,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-cop-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1822658,7 +1822658,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-scoap2025-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1822701,7 +1822701,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-transcript-2</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1822744,7 +1822744,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-verfblog-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1822787,7 +1822787,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2023tib-2</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1822830,7 +1822830,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-transcript-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1822873,7 +1822873,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-transcript-2</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1822916,7 +1822916,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-datacitetib-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1822959,7 +1822959,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-doab-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1823002,7 +1823002,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-transcript-2</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1823045,7 +1823045,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-anrev2017heb-2</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1823088,7 +1823088,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-doaj-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1823131,7 +1823131,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-doab-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1823174,7 +1823174,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-aphys-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1823217,7 +1823217,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-doaj-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1823260,7 +1823260,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-doab-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1823303,7 +1823303,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-doab-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1823346,7 +1823346,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-doaj-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1823389,7 +1823389,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2025tib-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1823432,7 +1823432,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-obp-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1823475,7 +1823475,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-olh-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1823518,7 +1823518,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-datacitetib-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1823561,7 +1823561,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-scipost-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1823604,7 +1823604,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-scoap2025-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1823647,7 +1823647,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-transcript-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1823690,7 +1823690,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-transcript-2</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1823733,7 +1823733,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-dgb-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1823776,7 +1823776,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-cogitatio-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1823819,7 +1823819,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2023tib-2</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1823862,7 +1823862,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2024tib-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1823905,7 +1823905,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-edp-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1823971,7 +1823971,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-nomos-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1824014,7 +1824014,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-ems-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1824057,7 +1824057,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-scoap2025-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1824100,7 +1824100,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2025tib-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1824143,7 +1824143,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2024tib-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1824186,7 +1824186,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2023tib-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1824229,7 +1824229,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2023tib-2</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1824272,7 +1824272,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-olh-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1824315,7 +1824315,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-scipost-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1824358,7 +1824358,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-plos-11</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1824401,7 +1824401,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-cogitatio-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1824444,7 +1824444,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-transcript-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1824487,7 +1824487,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-transcript-2</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1824530,7 +1824530,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-verfblog-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1824573,7 +1824573,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-edp-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1824616,7 +1824616,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-obp-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1824659,7 +1824659,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-iwa-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1824702,7 +1824702,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-oleconzbw-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1824745,7 +1824745,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-aphys-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1824788,7 +1824788,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-duncker-2</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1824831,7 +1824831,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-philpap-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1824874,7 +1824874,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-mit-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1824917,7 +1824917,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-jmir2025zbmed-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1824960,7 +1824960,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-mit-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1825003,7 +1825003,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-transcript-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1825046,7 +1825046,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-transcript-2</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1825089,7 +1825089,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-ku-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1825138,7 +1825138,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-dgb-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1825210,7 +1825210,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-cogitatio-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1825253,7 +1825253,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2025slub-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1825296,7 +1825296,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2024tib-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1825339,7 +1825339,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-scipost-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1825382,7 +1825382,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-scoap2025-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1825425,7 +1825425,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-plos2025tib-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1825468,7 +1825468,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-doaj-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1825511,7 +1825511,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-edp-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1825554,7 +1825554,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-ems-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1825597,7 +1825597,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-frontiers2024zbmed-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1825640,7 +1825640,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2024tib-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1825683,7 +1825683,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2023tib-2</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1825726,7 +1825726,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-mohr-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1825769,7 +1825769,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-olh-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1825812,7 +1825812,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-scoap2025-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1825855,7 +1825855,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-transcript-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1825898,7 +1825898,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-transcript-2</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1825941,7 +1825941,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-verfblog-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1825984,7 +1825984,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-degruy2025sub-6</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1826027,7 +1826027,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-anrev2017heb-2</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1826070,7 +1826070,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-degruy2025sub-5</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1826113,7 +1826113,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-degruy2025sub-4</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1826156,7 +1826156,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2025slub-2</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1826199,7 +1826199,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-olh-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1826242,7 +1826242,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-scoap2025-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1826285,7 +1826285,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-transcript-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1826328,7 +1826328,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-doaj-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1826371,7 +1826371,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2023tib-2</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1826414,7 +1826414,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-scoap2025-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1826457,7 +1826457,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-arxiv-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1826500,7 +1826500,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-aps-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1826543,7 +1826543,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-anrev2017heb-6</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1826586,7 +1826586,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-scoap-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1826629,7 +1826629,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-edp-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1826672,7 +1826672,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-ems-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1826715,7 +1826715,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2023tib-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1826758,7 +1826758,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2023tib-2</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1826801,7 +1826801,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-olh-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1826844,7 +1826844,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-scoap2025-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1826887,7 +1826887,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-datacitetib-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1826930,7 +1826930,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-verfblog-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1826973,7 +1826973,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-transcript-2</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1827016,7 +1827016,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-duke-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1827059,7 +1827059,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-crossref-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1827108,7 +1827108,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-transcript-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1827151,7 +1827151,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-msp-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1827194,7 +1827194,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-anrev2017heb-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1827237,7 +1827237,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-educonsortoa2025fiderz-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1827280,7 +1827280,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-aps-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1827323,7 +1827323,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-scoap2025-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1827366,7 +1827366,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-scoap2025-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1827409,7 +1827409,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-dgb-2</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1827476,7 +1827476,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-pkp-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1827519,7 +1827519,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-crossref-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1827562,7 +1827562,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-orcid-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1827605,7 +1827605,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-dspacetub-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1827672,7 +1827672,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-doab-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1827715,7 +1827715,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-plos2023tib-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1827758,7 +1827758,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-dgb-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1827813,7 +1827813,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-educonsortoa2025fiderz-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1827856,7 +1827856,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2025slub-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1827899,7 +1827899,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-transcript-2</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1827942,7 +1827942,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-transcript-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1827985,7 +1827985,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-vdi2023tib-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1828028,7 +1828028,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-doaj-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1828071,7 +1828071,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2023tib-2</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1828114,7 +1828114,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-plos2023tib-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1828157,7 +1828157,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-verfblog-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1828200,7 +1828200,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-anrev2017heb-2</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1828243,7 +1828243,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-ems-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1828286,7 +1828286,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2025slub-2</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1828329,7 +1828329,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2024tib-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1828372,7 +1828372,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2023tib-2</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1828415,7 +1828415,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-msp-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1828458,7 +1828458,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-obp-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1828501,7 +1828501,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-oleconzbw-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1828544,7 +1828544,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-olh-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1828587,7 +1828587,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-plos2025tib-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1828630,7 +1828630,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-scoap2025-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1828673,7 +1828673,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-transcript-2</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1828716,7 +1828716,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-transcript-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1828759,7 +1828759,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-verfblog-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1828802,7 +1828802,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-scoap2025-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1828845,7 +1828845,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2024tib-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1828888,7 +1828888,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2023tib-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1828931,7 +1828931,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2023tib-2</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1828974,7 +1828974,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-olh-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1829017,7 +1829017,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-scipost-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1829060,7 +1829060,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-transcript-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1829103,7 +1829103,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-transcript-2</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1829146,7 +1829146,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-doaj-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1829189,7 +1829189,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-doab-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1829232,7 +1829232,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-ems-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1829275,7 +1829275,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-obp-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1829318,7 +1829318,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-scoap2025-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1829361,7 +1829361,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-cop-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1829421,7 +1829421,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-verfblog-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1829464,7 +1829464,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-obp-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1829507,7 +1829507,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-olh-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1829550,7 +1829550,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-plos-11</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1829593,7 +1829593,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-scipost-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1829636,7 +1829636,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-doaj-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1829679,7 +1829679,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-cogitatio-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1829722,7 +1829722,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-berghahn-3</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1829765,7 +1829765,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-mit-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1829808,7 +1829808,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-oleconzbw-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1829851,7 +1829851,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-lsp-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1829894,7 +1829894,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-transcript-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1829937,7 +1829937,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-transcript-2</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1829980,7 +1829980,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-ku-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1830029,7 +1830029,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2025tib-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1830072,7 +1830072,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2024tib-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1830115,7 +1830115,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2023tib-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1830158,7 +1830158,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2023tib-2</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1830201,7 +1830201,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2025slub-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1830244,7 +1830244,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2025slub-2</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1830287,7 +1830287,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2025slub-3</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1830330,7 +1830330,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-anrev2017heb-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1830373,7 +1830373,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-duncker-3</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1830416,7 +1830416,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-degruy2023bsb-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1830459,7 +1830459,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-degruy2025sub-5</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1830502,7 +1830502,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-degruy2025sub-4</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1830545,7 +1830545,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-degruy2025sub-6</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1830588,7 +1830588,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-lsp-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1830631,7 +1830631,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-olh-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1830674,7 +1830674,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-philpap-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1830717,7 +1830717,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-scoap2025-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1830760,7 +1830760,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-transcript-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1830803,7 +1830803,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-cogitatio-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1830846,7 +1830846,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-frontiers2024zbmed-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1830889,7 +1830889,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-mdpi2025zbmed-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1830932,7 +1830932,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-plos-11</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1830975,7 +1830975,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-edp-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1831018,7 +1831018,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-transcript-2</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1831061,7 +1831061,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-doab-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1831104,7 +1831104,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-plos-11</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1831147,7 +1831147,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-doaj-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1831190,7 +1831190,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-doab-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1831233,7 +1831233,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-datacitetib-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1831276,7 +1831276,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-mdpi2025zbmed-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1831319,7 +1831319,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-frontiers2024zbmed-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1831362,7 +1831362,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-scoap2025-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1831405,7 +1831405,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-doaj-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1831448,7 +1831448,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-sowidatanet-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1831491,7 +1831491,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-scoap2025-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1831534,7 +1831534,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2025tib-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1831577,7 +1831577,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-plos-6</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1831620,7 +1831620,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-doaj-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1831663,7 +1831663,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-doab-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1831706,7 +1831706,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-doaj-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1831749,7 +1831749,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-datacitetib-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1831792,7 +1831792,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-transcript-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1831835,7 +1831835,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-aphys-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1831878,7 +1831878,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-datacitetib-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1831921,7 +1831921,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-duke-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1831964,7 +1831964,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-fsteiner-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1832007,7 +1832007,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-frontiers2024zbmed-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1832050,7 +1832050,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-ku-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1832093,7 +1832093,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-mdpi2025zbmed-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1832136,7 +1832136,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-olh-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1832179,7 +1832179,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-scoap2025-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1832222,7 +1832222,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-scipost-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1832265,7 +1832265,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-msp-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1832308,7 +1832308,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-scoap2025-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1832351,7 +1832351,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-anrev2017heb-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1832394,7 +1832394,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-dgb-2</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1832437,7 +1832437,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-frontiers2024zbmed-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1832480,7 +1832480,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-mdpi-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1832547,7 +1832547,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-doaj-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1832590,7 +1832590,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-edp-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1832639,7 +1832639,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-olh-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1832682,7 +1832682,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-plos-12</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1832725,7 +1832725,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-scoap2025-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1832768,7 +1832768,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-frontiers2024zbmed-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1832811,7 +1832811,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2024tib-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1832854,7 +1832854,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2023tib-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1832897,7 +1832897,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-transcript-2</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1832940,7 +1832940,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-scipost-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1832983,7 +1832983,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-scoap2025-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1833026,7 +1833026,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-cop-2</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1833069,7 +1833069,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-asm-2</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1833136,7 +1833136,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-anrev2017heb-2</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1833179,7 +1833179,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2024tib-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1833222,7 +1833222,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-arxiv-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1833265,7 +1833265,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-doab-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1833308,7 +1833308,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-scoap2025-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1833351,7 +1833351,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-koala2024tib-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1833394,7 +1833394,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-olh-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1833437,7 +1833437,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-plos-11</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1833480,7 +1833480,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-scipost-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1833523,7 +1833523,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-transcript-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1833566,7 +1833566,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-transcript-2</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
@@ -1833609,7 +1833609,7 @@
     </opencost:participation>
     <opencost:primary_identifier>
       <opencost:value>oc-datacitetib-1</opencost:value>
-      <opencost:type>OpenCostId</opencost:type>
+      <opencost:type>opencostid</opencost:type>
     </opencost:primary_identifier>
     <opencost:cost_data>
       <opencost:invoice_group>
