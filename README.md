@@ -16,7 +16,7 @@ At the moment OpenAPC provides the following cost data:
 
 | Entity                      | Count                                     | Aggregated Sum (€)               | Contributing Institutions                                         |
 |-----------------------------|-------------------------------------------|----------------------------------|-------------------------------------------------------------------|
-| Articles (APCs)             |299,360                  | 631,099,199    | 495                   |
+| Articles (APCs)             |299,364                  | 631,108,116    | 495                   |
 | Monographs (BPCs)           |2,811                           | 18,653,782             | 123                            |
 | OA Agreements/Contracts     |1,629                 | 217,370,362   | 143                  |
 
@@ -1033,11 +1033,11 @@ The following institutions have contributed to OpenAPC so far:
 
 
 
-The APC data set contains information on 274,122 Open Access journal articles for which publication fees were paid on an article basis. These articles were published in fully Open Access and hybrid journals, and the corresponding fees were supported financially by 493 research-performing institutions and research funders.
+The APC data set contains information on 274,126 Open Access journal articles for which publication fees were paid on an article basis. These articles were published in fully Open Access and hybrid journals, and the corresponding fees were supported financially by 493 research-performing institutions and research funders.
 
-In total, article publication fee spending covered by the OpenAPC initiative amounted to € 571,403,310. The average payment was € 2,084 and the median was € 1,925.
+In total, article publication fee spending covered by the OpenAPC initiative amounted to € 571,412,227. The average payment was € 2,084 and the median was € 1,925.
 
-204,811 articles in the data set were published in fully open access journals. Total spending on publication fees for these articles amounts to € 390,773,417, including value-added tax; the average payment was € 1,908 (median =  € 1,763, SD = € 943).
+204,815 articles in the data set were published in fully open access journals. Total spending on publication fees for these articles amounts to € 390,782,334, including value-added tax; the average payment was € 1,908 (median =  € 1,763, SD = € 943).
 
 Hybrid open access journals rely on both publication fees and subscriptions as revenue source. 69,311 articles in the data set were published in hybrid journals. Total expenditure amounts to 180,629,893 €; the average fee was € 2,606 (median =  € 2,541, SD = € 1,201).
 
@@ -1074,8 +1074,8 @@ Articles published under OA publishing agreements, including cases where APCs ar
 |2021   |      25,365|   1,799|     1,753|  27.0 -  8,341|           3,890|       2,568|         2,520|    30.2 - 11,400|
 |2022   |      27,044|   2,066|     1,989|  12.4 - 11,175|           3,181|       2,910|         2,730|     2.1 - 22,210|
 |2023   |      23,934|   2,275|     2,200|  35.0 -  9,893|           3,835|       3,028|         2,866|   106.4 - 11,895|
-|2024   |      18,911|   2,434|     2,382|  10.3 -  9,758|           2,932|       3,135|         3,014|    28.4 - 13,044|
-|2025   |       9,814|   2,578|     2,439|  20.0 -  8,854|           1,731|       3,331|         3,165|    95.0 - 13,166|
+|2024   |      18,911|   2,434|     2,382|  10.3 -  9,758|           2,931|       3,136|         3,014|    28.4 - 13,044|
+|2025   |       9,818|   2,578|     2,439|  20.0 -  8,854|           1,732|       3,330|         3,164|    95.0 - 13,166|
 |2026   |         602|   2,413|     2,281|  66.0 -  7,503|              81|       3,124|         3,195|   199.0 -  8,120|
 
 
