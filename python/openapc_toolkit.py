@@ -1156,7 +1156,7 @@ def get_period_as_date(period_string):
             return date
         except ValueError:
             continue
-    return None
+    raise ValueError("Date string '{}' is no valid OpenAPC date format".format(period_string))
 
 def is_wellformed_ISSN(issn_string):
     issn_match = ISSN_RE.match(issn_string)

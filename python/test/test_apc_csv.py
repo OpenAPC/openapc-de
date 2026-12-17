@@ -294,7 +294,7 @@ def check_common_field_content(row_object):
         fail(line_str + 'the column "period" must not be empty')
     else:
         try:
-            period_date = datetime.datetime.strptime(row['period'], "%Y")
+            period_date = oat.get_period_as_date(row['period'])
             if period_date.year > CURRENT_YEAR + 10:
                 msg = 'the date value in column "period" ("{}") is more than 10 years in the future'
                 fail(line_str + msg.format(row["period"]))
@@ -408,8 +408,8 @@ def check_contract_field_content(row_object):
         if not oat.has_value(row[field]):
             fail(line_str + 'the column "' + field + '" must not be empty')
     try:
-        from_date = datetime.datetime.strptime(row['period_from'], "%Y")
-        to_date = datetime.datetime.strptime(row['period_to'], "%Y")
+        from_date = oat.get_period_as_date(row['period_from'])
+        to_date = oat.get_period_as_date(row['period_to'])
         if to_date < from_date:
             msg = 'the to_period date {} occurs earlier than the from_period date {}'
             fail(line_str + msg.format(row["period_to"], row["period_from"]))
@@ -719,7 +719,7 @@ def check_ta_data(row_object):
         agreement = row["agreement"]
         publisher = row["publisher"]
         doi = row["doi"]
-        period = row["period"]
+        period = oat.get_period_as_date(row["period"])
         if not oat.has_value(row["group_id"]):
             msg = 'missing group_id for agreement "{}" [{}]'
             ret = line_str + msg.format(agreement, doi)
@@ -746,11 +746,11 @@ def check_ta_data(row_object):
                 msg = 'agreement name "{}" for group_id {} does not match values in linked contract record (contract_name: "{}"; identifier: "{}")'
                 ret = line_str + msg.format(agreement, group_id, contract_name, identifier)
                 fail(ret)
-            period_from = row_object.row["period_from"]
-            period_to = row_object.row["period_to"]
-            if period < period_from or period > period_to:
+            period_from = oat.get_period_as_date(row_object.row["period_from"])
+            period_to = oat.get_period_as_date(row_object.row["period_to"])
+            if period.year < period_from.year or period.year > period_to.year:
                 msg = 'period {} for doi {} is outside linked contract period ({}, {}-{})'
-                ret = line_str + msg.format(period, doi, group_id, period_from, period_to)
+                ret = line_str + msg.format(period.year, doi, group_id, period_from, period_to)
                 fail(ret)
 
 @pytest.mark.parametrize("row_object", APC_DATA)
