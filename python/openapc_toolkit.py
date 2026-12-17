@@ -1143,6 +1143,21 @@ def get_normalised_DOI(doi_string):
             return None
     return None
 
+def get_period_as_date(period_string):
+    """
+    Obtain the value of a period field (period, period_from, period_to) as a datetime.datetime object.
+
+    Takes different date granularities into account (YYYY, YYYY-MM, YYYY-MM-DD)
+    """
+    formats = ["%Y", "%Y-%m", "%Y-%m-%d"]
+    for format_str in formats:
+        try:
+            date = datetime.datetime.strptime(period_string, format_str)
+            return date
+        except ValueError:
+            continue
+    return None
+
 def is_wellformed_ISSN(issn_string):
     issn_match = ISSN_RE.match(issn_string)
     if issn_match is not None:
@@ -2629,17 +2644,17 @@ def process_row(row, row_num, column_map, num_required_columns, additional_isbn_
         if "group_id" in current_row:
             group_id_dict = CONTRACTS_LOOKUP.get_by_group_id(current_row["group_id"])
             if group_id_dict is not None:
-                period = int(current_row["period"])
-                period_from = int(group_id_dict["period_from"][0])
-                period_to = int(group_id_dict["period_to"][0])
-                if period < period_from:
+                period = get_period_as_date(current_row["period"])
+                period_from = get_period_as_date(group_id_dict["period_from"][0])
+                period_to = get_period_as_date(group_id_dict["period_to"][0])
+                if period.year < period_from.year:
                     msg = "Line %s: Article period (%s) is outside contract period (%s-%s), setting it to %s"
-                    current_row["period"] = str(period_from)
-                    logging.warning(msg, row_num, period, period_from, period_to, period_from)
-                elif period > period_to:
+                    current_row["period"] = str(period_from.year)
+                    logging.warning(msg, row_num, period.year, period_from, period_to, period_from.year)
+                elif period.year > period_to.year:
                     msg = "Line %s: Article period (%s) is outside contract period (%s-%s), setting it to %s"
-                    current_row["period"] = str(period_to)
-                    logging.warning(msg, row_num, period, period_from, period_to, period_to)
+                    current_row["period"] = str(period_to.year)
+                    logging.warning(msg, row_num, period.year, period_from, period_to, period_to.year)
         current_row["period_from"] = current_row["period"]
         current_row["period_to"] = current_row["period"]
         current_row["cost_type"] = "NA"
