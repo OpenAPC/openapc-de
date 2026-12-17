@@ -29,6 +29,8 @@ CONTRACTS_LOOKUP = oat.ContractsLookup()
 ESAC_LOOKUP = oat.ESACHandling()
 ROR_MAP = oat._create_institution_map_dict("ror_id")
 
+OPENCOST_DATE_RE = re.compile(r"^\d{4}(-[0-1]\d(-[0-3]\d)?)?$")
+
 OPENCOST_EXTRACTION_FIELDS = OrderedDict([
     ("institution_ror", "opencost:institution//opencost:id[opencost:type='ror']//opencost:value"),
     ("institution", "opencost:institution//opencost:name[opencost:type='short']//opencost:value"),
@@ -59,7 +61,7 @@ OPENCOST_EXTRACTION_FIELDS = OrderedDict([
 OPENCOST_CONTRACT_EXTRACTION_FIELDS = OrderedDict([
     ("institution_ror", "opencost:institution//opencost:id[opencost:type='ror']//opencost:value"),
     ("contract_name", "opencost:contract_name"),
-    ("contract_id", "opencost:primary_identifier[opencost:type='ESAC']//opencost:value")
+    ("contract_id", "opencost:primary_identifier//opencost:value"),
 ])
 
 # Do not quote the values in 'period' and all cost columns
@@ -155,7 +157,8 @@ def _process_oc_invoice_data(invoice_element, namespaces, strict_vat=True, optio
         'vat_with_vat': 'An "amount_paid" element with cost_type "vat" should not ' +
                         'have a "vat" sub element.',
         'add_amounts_paid': 'Cost type {} occurs more than once in the same ' +
-                       'invoice, adding amounts ({} + {} = {})'
+                       'invoice, adding amounts ({} + {} = {})',
+        'invalid_date': 'Could not extract a year from date string {}'
     }
     if optional_identifier is not None:
         for key, value in msgs.items():
@@ -186,11 +189,13 @@ def _process_oc_invoice_data(invoice_element, namespaces, strict_vat=True, optio
             # Apply processing rules depending on field type
             if field in ["date_paid", "date_invoice"]:
                 target_field = field
-                if re.match(r"\d{4}-[0-1]{1}\d(-[0-3]{1}\d)?", result.text):
+                date_str = result.text.strip()
+                if OPENCOST_DATE_RE.match(date_str):
                     value = result.text[:4]
+                    data["dates"][target_field] = value
                 else:
-                    value = result.text
-                data["dates"][target_field] = value
+                    ret["error_msg"] = msgs["invalid_date"].format(date_str)
+                    return ret
             elif field == "amount_paid":
                 cur = result.find("opencost:currency", namespaces).text
                 cost_type = result.find("opencost:cost_type", namespaces).text
@@ -267,12 +272,13 @@ def _process_oc_contract_cost_data(cost_data_element, namespaces):
         "date_invoice_only": "Period for invoice '{}' could only " +
                              "be inferred from the date_invoice element, which " +
                              "might be inaccurate (should be extracted from " +
-                             "'from' and 'to instead')"
+                             "'from' and 'to instead')",
+        "invalid_date": "Could not extract a year from date string {}"
     }
 
     date_xpaths = {
-        "from": "opencost:invoices_period//opencost:from",
-        "to": "opencost:invoices_period//opencost:to",
+        "period_from": "opencost:invoices_period//opencost:from",
+        "period_to": "opencost:invoices_period//opencost:to",
     }
 
     ret = {
@@ -293,20 +299,15 @@ def _process_oc_contract_cost_data(cost_data_element, namespaces):
         }
         data["group_id"] = group_element.find("opencost:group_id", namespaces).text
         # extract and check the group period
-        years = {}
+        dates = {}
         for field, xpath in date_xpaths.items():
             result = group_element.find(xpath, namespaces)
-            if re.match(r"\d{4}-[0-1]{1}\d(-[0-3]{1}\d)?", result.text):
-                value = result.text[:4]
+            date_str = result.text.strip()
+            if OPENCOST_DATE_RE.match(date_str):
+                data[field] = date_str
             else:
-                value = result.text
-            years[field] = value
-        if years["from"] != years["to"]:
-            msg = msgs["from_to_diff"].format(data["group_id"], years["from"], years["to"])
-            ret["error_msg"] = msg
-            return ret
-        else:
-            data["period"] = years["from"]
+                ret["error_msg"] = msgs["invalid_date"].format(date_str)
+                return ret
         invoice_elements = group_element.findall("opencost:invoice", namespaces)
         for invoice_element in invoice_elements:
             processed_invoice = _process_oc_invoice_data(invoice_element, namespaces, strict_vat=False, optional_identifier=data["group_id"])
@@ -426,8 +427,8 @@ def transform_invoice_group(invoice_group):
         "contract_name": contract_name,
         "identifier": invoice_group["contract_id"],
         "group_id": invoice_group["group_id"],
-        "period_from": invoice_group["period"],
-        "period_to": invoice_group["period"],
+        "period_from": invoice_group["period_from"],
+        "period_to": invoice_group["period_to"],
     }
     for invoice in invoice_group["invoices"]:
         for cost_type, amount in invoice["costs"]:
@@ -662,7 +663,7 @@ def detect_invoice_group_duplicates(invoice_groups):
             continue
         for j in range(i + 1, len(invoice_groups)):
             comp_group = invoice_groups[j]
-            for field in ["group_total_costs", "institution_ror", "period", "contract_id"]:
+            for field in ["group_total_costs", "institution_ror", "period_from", "period_to", "contract_id"]:
                 if group[field] != comp_group[field]:
                     break
             else:
