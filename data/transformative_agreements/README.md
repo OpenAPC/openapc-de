@@ -16,7 +16,7 @@ Academic institutions and research funders globally are invited to contribute da
 
 ## Overview
 
-This dataset contains information on 268,715 articles, published at 583 institutions under 316 different transformative agreements. The data can also be inspected as a [treemap visualisation](https://treemaps.openapc.net/apcdata/ta-euro/).
+This dataset contains information on 268,892 articles, published at 583 institutions under 316 different transformative agreements. The data can also be inspected as a [treemap visualisation](https://treemaps.openapc.net/apcdata/ta-euro/).
 
 ### Breakdown by agreement
 
@@ -26,11 +26,11 @@ This dataset contains information on 268,715 articles, published at 583 institut
 |:------------------------------------------------------------------------------------------------------------------------------------------------|--------:|
 |Springer Nature (DEAL) 2020-2023                                                                                                                 |    31287|
 |Wiley (DEAL) 2019-2023                                                                                                                           |    20847|
-|Springer Nature (DEAL) 2024-2028                                                                                                                 |    13780|
+|Springer Nature (DEAL) 2024-2028                                                                                                                 |    13827|
 |Springer Compact                                                                                                                                 |    13332|
 |Elsevier (CSAL) 2020-2023                                                                                                                        |    10742|
-|Elsevier (DEAL) 2023-2028                                                                                                                        |     9818|
-|Wiley (DEAL) 2024-2028                                                                                                                           |     7366|
+|Elsevier (DEAL) 2023-2028                                                                                                                        |     9869|
+|Wiley (DEAL) 2024-2028                                                                                                                           |     7434|
 |Elsevier (CSAL) 2024-2028                                                                                                                        |     5905|
 |Sage (CRKN) 2021-2023                                                                                                                            |     5811|
 |Elsevier (FinELib) 2021-2023                                                                                                                     |     4784|
@@ -73,7 +73,7 @@ This dataset contains information on 268,715 articles, published at 583 institut
 |Wiley (FinELib consortium) 2025-2026                                                                                                             |     1046|
 |Taylor & Francis (FinELib) 2020-2022                                                                                                             |     1041|
 |Sage (CSAL) 2023-2025                                                                                                                            |     1038|
-|Taylor & Francis (ZBW) 2024-2026                                                                                                                 |     1017|
+|Taylor & Francis (ZBW) 2024-2026                                                                                                                 |     1020|
 |Taylor & Francis (IReL) 2021-2023                                                                                                                |     1006|
 |IEEE (FinELib) 2021-2023                                                                                                                         |      933|
 |Taylor & Francis (KEMOE) 2024-2027                                                                                                               |      931|
@@ -167,7 +167,7 @@ This dataset contains information on 268,715 articles, published at 583 institut
 |Hogrefe (SUB Göttingen) 2024-2026                                                                                                                |      138|
 |Royal Society of Chemistry (CSAL) 2019-2020                                                                                                      |      133|
 |IEEE (CSAL) 2021-2024                                                                                                                            |      131|
-|ACS (HGF) 2023-2025                                                                                                                              |      127|
+|ACS (HGF) 2023-2025                                                                                                                              |      130|
 |Royal Society of Chemistry (KEMOE) 2017-2018                                                                                                     |      127|
 |Emerald (KEMOE) 2020-2022                                                                                                                        |      126|
 |IOP Publishing (KEMOE/FWF) 2020-2022                                                                                                             |      126|
@@ -250,8 +250,8 @@ This dataset contains information on 268,715 articles, published at 583 institut
 |American Chemical Society (CRUI-CARE) 2024-2026                                                                                                  |       31|
 |American Psychological Association (IReL) 2022-2024                                                                                              |       30|
 |Cambridge University Press (IReL) 2026-2028                                                                                                      |       30|
+|Company of Biologists (ZB MED) 2024-2026                                                                                                         |       30|
 |QNL IEEE Agreement                                                                                                                               |       30|
-|Company of Biologists (ZB MED) 2024-2026                                                                                                         |       29|
 |American Physical Society (IReL) 2025-2027                                                                                                       |       28|
 |Royal Irish Academy (IReL) 2021-2023                                                                                                             |       28|
 |ECS (TIB) 2024-2024                                                                                                                              |       25|
@@ -260,6 +260,7 @@ This dataset contains information on 268,715 articles, published at 583 institut
 |OUP (HU Berlin) 2024-2026                                                                                                                        |       22|
 |Springer Nature (FinELib consortium) 2025-2026                                                                                                   |       22|
 |The Royal Society (CSIC) 2024-2024                                                                                                               |       22|
+|Nature (MPDL) 2025-2028                                                                                                                          |       21|
 |Royal Irish Academy (IReL) 2024-2026                                                                                                             |       21|
 |IOP Publishing (CzechELib) 2023-2025                                                                                                             |       19|
 |Sage (CSIC) 2024-2025                                                                                                                            |       19|
@@ -268,7 +269,6 @@ This dataset contains information on 268,715 articles, published at 583 institut
 |CzechELib SAGE agreement                                                                                                                         |       18|
 |FinELib MJS agreement                                                                                                                            |       18|
 |Emerald (ZBW) 2023-2025                                                                                                                          |       17|
-|Nature (MPDL) 2025-2028                                                                                                                          |       17|
 |Sage (KEMOE) 2019-2022                                                                                                                           |       17|
 |AIP Publishing (CzechELib) 2023-2025                                                                                                             |       16|
 |Sage (KEMOE) 2016-2018                                                                                                                           |       16|
@@ -505,6 +505,7 @@ This dataset contains information on 268,715 articles, published at 583 institut
 |McMaster University                                                                   |      385|
 |Maastricht University                                                                 |      382|
 |University of Bristol                                                                 |      378|
+|Alfred-Wegener-Institut                                                               |      377|
 |University of Nottingham                                                              |      377|
 |University Medical Center Utrecht                                                     |      375|
 |Western University                                                                    |      364|
@@ -561,7 +562,6 @@ This dataset contains information on 268,715 articles, published at 583 institut
 |Tilburg University                                                                    |      208|
 |University of York                                                                    |      205|
 |University of Manitoba                                                                |      201|
-|Alfred-Wegener-Institut                                                               |      200|
 |Örebro University                                                                     |      200|
 |University of Bath                                                                    |      199|
 |Hanken School of Economics                                                            |      198|

@@ -315,6 +315,9 @@
         }
       },
       "0027-8424": {
+        "is_hybrid": {
+          "2025": "TRUE"
+        },
         "publisher": {
           "2019": "Proceedings of the National Academy of Sciences",
           "2020": "Proceedings of the National Academy of Sciences",
